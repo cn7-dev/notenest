@@ -1,0 +1,1 @@
+{"framework":"vite","rewrites":[{"source":"/health","destination":"/api/index"},{"source":"/notes","destination":"/api/index"},{"source":"/notes/:id","destination":"/api/index"}]}
